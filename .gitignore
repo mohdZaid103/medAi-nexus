@@ -1,0 +1,85 @@
+
+# ==============================
+# Python Environment
+# ==============================
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# IDE and Editor
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Dataset - Do Not Upload
+# ==============================
+datasets/
+data/
+*.zip
+*.rar
+*.7z
+
+# ==============================
+# Trained Models and Weights
+# ==============================
+*.h5
+*.hdf5
+*.keras
+*.pth
+*.pt
+*.onnx
+*.pb
+*.tflite
+*.joblib
+*.pkl
+
+# ==============================
+# Model and Feature Cache
+# ==============================
+*_cache*
+*.npy
+*.npz
+
+# ==============================
+# Generated Results and Reports
+# ==============================
+Radiology_AI_Results/
+runs/
+logs/
+*.log
+
+# ==============================
+# Python Build Files
+# ==============================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+outputs/
